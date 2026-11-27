@@ -7,7 +7,6 @@ struct employee
     int code;
     float salary;
     char name[20];
-
 }e1,e2;
 
 int main()
