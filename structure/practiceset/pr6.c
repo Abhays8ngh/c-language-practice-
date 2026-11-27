@@ -27,7 +27,7 @@ int compare(dt d1, dt d2){
 }
 
 int main()
-{
+{ 
     dt d1={12,2,2028};
     dt d2={13,4,2027};
     int c=compare(d1, d2);
