@@ -1,20 +1,17 @@
-// Print a Celsius to Fahrenheit table from 0 to 100 in steps of 10
+// Check whether a given year is a leap year
 #include <stdio.h>
 
 int main()
 {
-    int c;
-    printf("table of celsius to fahrenheit\n");
-    
-    for (int i = 0; i <=100; i+10)
-    {
-        /* code */
-        
-        printf("%d %d\n",i, i*(9/5)+32);
-
-
+    int year, leap=0;
+    printf("enter a year\n");
+    scanf("%d",&year);
+    if ((year % 400 == 0) || (year % 4 == 0 && year % 100 != 0)) {
+        printf("%d leap year hai\n", year);
+    } else {
+        printf("%d leap year nahi hai\n", year);
     }
+
     
     return 0;
 }
-
