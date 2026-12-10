@@ -4,3 +4,4 @@
 //   if (i == 5) break;
 //   printf("%d ", i);
 // }   
+// ouput :1,2,4
