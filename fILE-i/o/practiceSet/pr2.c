@@ -2,17 +2,15 @@
 
 int main()
 {
-    FILE *ptr;
-    ptr=fopen("file.txt","w");
-    for (int i = 0; i < 10; i++)
-    {
-        /* code */
-        fprintf(ptr,"%d",4*(i+1));
+    FILE *p;
+    p = fopen("data.txt", "w");
+    if (p == NULL)
+{
+    printf("File not opened!");
 
-        fprintf(ptr,"%c",'\n');
+}   
+ fprintf(p, "Hello C Programming");
+  fclose(p);
 
-    }
-    fclose(ptr);
-    
     return 0;
 }

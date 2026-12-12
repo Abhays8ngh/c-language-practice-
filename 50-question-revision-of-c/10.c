@@ -29,30 +29,30 @@ int main()
 
     switch (operator)
     {
-        case '+':
-            result = a + b;
-            break;
+    case '+':
+        result = a + b;
+        break;
 
-        case '-':
-            result = a - b;
-            break;
+    case '-':
+        result = a - b;
+        break;
 
-        case '*':
-            result = a * b;
-            break;
+    case '*':
+        result = a * b;
+        break;
 
-        case '/':
-            if (b == 0)
-            {
-                printf("Error: Division by zero is not allowed!\n");
-                return 1;
-            }
-            result = a / b;
-            break;
-
-        default:
-            printf("Error: Invalid operator!\n");
+    case '/':
+        if (b == 0)
+        {
+            printf("Error: Division by zero is not allowed!\n");
             return 1;
+        }
+        result = a / b;
+        break;
+
+    default:
+        printf("Error: Invalid operator!\n");
+        return 1;
     }
 
     printf("\nResult = %g\n", result);

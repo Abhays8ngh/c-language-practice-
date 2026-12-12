@@ -1,0 +1,2 @@
+hello i am reding this by fgets function.
+thank you reading me
