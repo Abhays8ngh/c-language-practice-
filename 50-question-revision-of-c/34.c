@@ -9,7 +9,7 @@ int main()
     for (int i = 0; i < 10; i++)
     {
         /* code */
-        for (int j = 0; j < 10; j++)
+        for (int j = i+1; j < 10; j++)
         {
             /* code */
             if (a[i] > target && a[j] > target)
